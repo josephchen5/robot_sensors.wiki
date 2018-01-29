@@ -22,3 +22,31 @@ Welcome to the robot_sensors wiki!
 ## rviz
 ## bringup
 * `roslaunch robot_sensors midTank_bringup.launch `
+
+
+## EKF
+  odom0: wheel/odom
+  odom0_config: [true, true, false,
+                 false, false, true,
+                 true,  true,  true,
+                 false, false, true,
+                 false, false, false]
+
+  odom0_nodelay: true
+  odom0_differential: true
+  odom0_relative: false
+  #   ======== ADVANCED PARAMETERS ======== 
+  odom0_queue_size: 10
+
+  imu0: imu/data
+  imu0_config: [false, false, false,
+                true,  true,  true,
+                false, false, false,
+                true,  true,  true,
+                false,  false,  false]
+
+  imu0_nodelay: false
+  imu0_differential: false
+  imu0_relative: false
+  #   ======== ADVANCED PARAMETERS ======== 
+  imu0_queue_size: 10
