@@ -1,7 +1,8 @@
 Welcome to the robot_sensors wiki!
 
 
-## Launch
+# Launch
+## imu
 * Publisher and 3D visualization:
 > `roslaunch robot_sensors razor-pub-and-display.launch`
 * Publisher only:
@@ -10,8 +11,8 @@ Welcome to the robot_sensors wiki!
 > `roslaunch robot_sensors razor-pub-diags.launch`
 * 3D visualization only:
 > `roslaunch robot_sensors razor-display.launch`
-
 * `roslaunch robot_sensors my_razor-pub.launch`
+## base_link
 * `roslaunch robot_sensors my_bigTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_NO_tf.launch`
