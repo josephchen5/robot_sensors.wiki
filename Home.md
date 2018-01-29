@@ -20,4 +20,4 @@ Welcome to the robot_sensors wiki!
 ## EKF
 * `roslaunch robot_sensors my_ekf_wheel_imu.launch`
 ## rviz
-* rosrun rviz rviz -d `rospack find robot_sensors`/rviz/odom.rviz
+`rosrun rviz rviz -d `rospack find robot_sensors`/rviz/odom.rviz`
