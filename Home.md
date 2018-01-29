@@ -16,4 +16,5 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_bigTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_NO_tf.launch`
+* `roslaunch robot_sensors midtank_tf.launch.xml`
 
