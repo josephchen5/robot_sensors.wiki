@@ -1,5 +1,10 @@
 Welcome to the robot_sensors wiki!
 
+# udev
+* `roscd robot_sensors/rules`
+`sudo chmod +x initenv.sh`
+`sudo sh initenv.sh`
+
 
 # Launch
 ## imu
