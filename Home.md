@@ -28,6 +28,11 @@ Welcome to the robot_sensors wiki!
 * 3D visualization only:
 > `roslaunch robot_sensors razor-display.launch`
 * `roslaunch robot_sensors my_razor-pub.launch`
+## ydlidar
+* `roslaunch robot_sensors lidar_view.launch`
+* `roslaunch robot_sensors lidar.launch`
+
+
 ## base_link
 * `roslaunch robot_sensors my_bigTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
