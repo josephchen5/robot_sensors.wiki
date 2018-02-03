@@ -1,6 +1,9 @@
 Welcome to the robot_sensors wiki!
 
 # udev
+## 1
+
+## 2
 * `roscd robot_sensors/rules`
 * `sudo chmod +x initenv.sh`
 * `sudo sh initenv.sh`
