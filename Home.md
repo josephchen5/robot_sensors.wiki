@@ -1,7 +1,7 @@
 Welcome to the robot_sensors wiki!
 
 # udev
-## 1
+## usb port command
 * `lsusb`
 * `ls /dev/ttyUSB*`
 * `ls -l /dev |grep ttyUSB`
@@ -11,7 +11,7 @@ Welcome to the robot_sensors wiki!
 * `sudo chmod a+rw /dev/input/js0`
 
 
-## 2
+## usb device udev install
 * `roscd robot_sensors/rules`
 * `sudo chmod +x initenv.sh`
 * `sudo sh initenv.sh`
