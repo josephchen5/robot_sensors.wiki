@@ -2,6 +2,14 @@ Welcome to the robot_sensors wiki!
 
 # udev
 ## 1
+* `lsusb`
+* `ls /dev/ttyUSB*`
+* `ls -l /dev |grep ttyUSB`
+* `ls /dev/ttyACM*`
+* `ls -l /dev|grep ttyACM`
+* `sudo chmod a+rw /dev/ttyACM0`
+* `sudo chmod a+rw /dev/input/js0`
+
 
 ## 2
 * `roscd robot_sensors/rules`
