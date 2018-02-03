@@ -31,6 +31,8 @@ Welcome to the robot_sensors wiki!
 ## ydlidar
 * `roslaunch robot_sensors lidar_view.launch`
 * `roslaunch robot_sensors lidar.launch`
+## ZED
+* `roslaunch robot_sensors my_ZED_cam.launch`
 
 
 ## base_link
