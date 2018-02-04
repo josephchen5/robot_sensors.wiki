@@ -48,7 +48,7 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_rtabmap.launch subscribe_scan:=false rtabmap_approx_sync:=false`
 * use lidar scan
 * `roslaunch robot_sensors my_rtabmap.launch subscribe_scan:=true rtabmap_approx_sync:=true`
-
+* `roslaunch robot_sensors my_rtabmap.launch subscribe_scan:=true rtabmap_approx_sync:=true Grid_FromDepth:=false`
 ## EKF
 * `roslaunch robot_sensors my_ekf_wheel_imu.launch`
 ## rviz
