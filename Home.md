@@ -32,7 +32,10 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors lidar_view.launch`
 * `roslaunch robot_sensors lidar.launch`
 ## ZED
-* `roslaunch robot_sensors my_ZED_cam.launch`
+* // A) With zed odometry:
+* `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=true`
+* // B) With rtabmap odometry:
+* `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=false`
 
 
 ## base_link
