@@ -18,6 +18,8 @@ Welcome to the robot_sensors wiki!
 
 
 # Launch
+## tf
+* `roslaunch robot_sensors midtank_tf.launch.xml`
 ## imu
 * Publisher and 3D visualization:
 > `roslaunch robot_sensors razor-pub-and-display.launch`
@@ -42,7 +44,6 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_bigTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_NO_tf.launch`
-* `roslaunch robot_sensors midtank_tf.launch.xml`
 ## EKF
 * `roslaunch robot_sensors my_ekf_wheel_imu.launch`
 ## rviz
