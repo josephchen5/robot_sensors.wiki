@@ -49,6 +49,7 @@ Welcome to the robot_sensors wiki!
 * use lidar scan
 
 ## GPS
+* https://github.com/KumarRobotics/ublox.git
 * `roslaunch robot_sensors ublox_device_rover.launch`
 * `roslaunch robot_sensors ublox_device_base.launch`
 
