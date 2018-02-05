@@ -48,6 +48,11 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_rtabmap.launch`
 * use lidar scan
 
+## GPS
+* `roslaunch robot_sensors ublox_device_rover.launch`
+* `roslaunch robot_sensors ublox_device_base.launch`
+
+
 ## EKF
 * `roslaunch robot_sensors my_ekf_wheel_imu.launch`
 ## rviz
