@@ -45,10 +45,9 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_NO_tf.launch`
 ## rtabmap
-* `roslaunch robot_sensors my_rtabmap.launch subscribe_scan:=false rtabmap_approx_sync:=false`
+* `roslaunch robot_sensors my_rtabmap.launch`
 * use lidar scan
-* `roslaunch robot_sensors my_rtabmap.launch subscribe_scan:=true rtabmap_approx_sync:=true`
-* `roslaunch robot_sensors my_rtabmap.launch subscribe_scan:=true rtabmap_approx_sync:=true Grid_FromDepth:=false`
+
 ## EKF
 * `roslaunch robot_sensors my_ekf_wheel_imu.launch`
 ## rviz
