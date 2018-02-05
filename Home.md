@@ -1,4 +1,6 @@
 Welcome to the robot_sensors wiki!
+* `rosdep install --from-paths src --ignore-src`
+
 
 # udev
 ## usb port command
