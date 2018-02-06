@@ -49,7 +49,7 @@ Welcome to the robot_sensors wiki!
 ## rtabmap
 * `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=false`     (exact sync)
 * use lidar scan
-* `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=true`      (approx sync)
+* `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=true subscribe_scan:=true Grid_FromDepth:=false`      (approx sync)
 
 
 ## GPS
