@@ -49,6 +49,8 @@ Welcome to the robot_sensors wiki!
 ## rtabmap
 * `roslaunch robot_sensors my_rtabmap.launch`
 * use lidar scan
+* `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=true` (approx sync)
+
 
 ## GPS
 * https://github.com/KumarRobotics/ublox.git
