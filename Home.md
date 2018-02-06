@@ -54,6 +54,8 @@ Welcome to the robot_sensors wiki!
 * https://github.com/KumarRobotics/ublox.git
 * `roslaunch robot_sensors ublox_device_rover.launch`
 * `roslaunch robot_sensors ublox_device_base.launch`
+* rviz_satellite
+* https://github.com/gareth-cross/rviz_satellite.git
 
 
 ## EKF
