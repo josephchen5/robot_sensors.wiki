@@ -46,6 +46,9 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_bigTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_NO_tf.launch`
+
+* `roslaunch robot_sensors keyboard_teleop.launch`
+
 ## rtabmap
 * `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=false`     (exact sync)
 * use lidar scan
