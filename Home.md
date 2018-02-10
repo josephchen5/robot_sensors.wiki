@@ -65,6 +65,8 @@ Welcome to the robot_sensors wiki!
 
 ## EKF
 * `roslaunch robot_sensors my_ekf_wheel_imu.launch`
+* `roslaunch robot_sensors my_ekf.launch`
+
 ## rviz
 ## bringup
 * `roslaunch robot_sensors midTank_bringup.launch `
