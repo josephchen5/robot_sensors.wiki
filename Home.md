@@ -69,7 +69,7 @@ Welcome to the robot_sensors wiki!
 
 ## rviz
 ## bringup
-* `roslaunch robot_sensors midTank_bringup.launch `
+* `roslaunch robot_sensors midTank_bringup.launch ZED_publish_tf:=false`
 
 
 ## EKF
