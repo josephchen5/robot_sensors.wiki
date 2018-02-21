@@ -31,7 +31,7 @@ Welcome to the robot_sensors wiki!
 > `roslaunch robot_sensors razor-pub-diags.launch`
 * 3D visualization only:
 > `roslaunch robot_sensors razor-display.launch`
-* `roslaunch robot_sensors my_razor-pub.launch`
+* `roslaunch robot_sensors my_razor-pub.launch razor_SEN:=10736`
 ## ydlidar
 * `roslaunch robot_sensors lidar_view.launch`
 * `roslaunch robot_sensors lidar.launch`
