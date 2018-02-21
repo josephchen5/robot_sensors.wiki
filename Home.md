@@ -24,7 +24,7 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors midtank_tf.launch.xml`
 ## imu
 * Publisher and 3D visualization:
-> `roslaunch robot_sensors razor-pub-and-display.launch`
+> `roslaunch robot_sensors razor-pub-and-display.launch razor_SEN:=10736`
 * Publisher only:
 > `roslaunch robot_sensors razor-pub.launch`
 * Publisher only with diagnostics:
