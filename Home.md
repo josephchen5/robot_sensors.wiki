@@ -32,6 +32,12 @@ Welcome to the robot_sensors wiki!
 * 3D visualization only:
 > `roslaunch robot_sensors razor-display.launch`
 * `roslaunch robot_sensors my_razor-pub.launch razor_SEN:=10736`
+## px4
+* `sudo apt-get install ros-indigo-mavros`
+* `sudo apt-get install ros-kinetic-mavros`
+
+
+
 ## ydlidar
 * `roslaunch robot_sensors lidar_view.launch`
 * `roslaunch robot_sensors lidar.launch`
