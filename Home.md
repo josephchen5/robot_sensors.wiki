@@ -105,3 +105,8 @@ Welcome to the robot_sensors wiki!
   imu0_relative: false
   #   ======== ADVANCED PARAMETERS ======== 
   imu0_queue_size: 10
+## px4安裝問題
+GeographicLib exception: File not readable /usr/share/GeographicLib/geoids/egm96-5.pgm | Run install_geographiclib_dataset.sh script in order to install Geoid Model dataset!
+* `wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh`
+* `sudo chmod +x install_geographiclib_datasets.sh`
+* `./install_geographiclib_datasets.sh`
