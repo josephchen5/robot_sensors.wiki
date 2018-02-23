@@ -35,8 +35,8 @@ Welcome to the robot_sensors wiki!
 ## px4
 * `sudo apt-get install ros-indigo-mavros`
 * `sudo apt-get install ros-kinetic-mavros`
-
-
+* `roslaunch robot_sensors px4.launch `
+* `roslaunch robot_sensors my_px4.launch `
 
 ## ydlidar
 * `roslaunch robot_sensors lidar_view.launch`
