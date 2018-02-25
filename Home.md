@@ -116,4 +116,59 @@ GeographicLib exception: File not readable /usr/share/GeographicLib/geoids/egm96
 ## bag
 roscd robot_sensors/bag
 
+cd '/media/nvidia/D5F2-E89E' 
+
+rosbag record /wheel/odom /camera/odom /mavros/imu/data /gps/fix /scan /camera/depth/depth_registered /camera/rgb/camera_info /camera/rgb/image_rect_color
+
 rosbag record -a
+
+Node [/ekf_se_odom]
+
+Subscriptions: 
+
+ * /camera/odom [nav_msgs/Odometry]
+ * /mavros/imu/data [sensor_msgs/Imu]
+ * /set_pose [unknown type]
+ * /tf [tf2_msgs/TFMessage]
+ * /tf_static [tf2_msgs/TFMessage]
+ * /wheel/odom [nav_msgs/Odometry]
+
+Node [/ekf_se_map]
+
+
+Subscriptions: 
+ * /mavros/imu/data [sensor_msgs/Imu]
+ * /odometry/gps [nav_msgs/Odometry]
+ * /set_pose [unknown type]
+ * /tf [tf2_msgs/TFMessage]
+ * /tf_static [tf2_msgs/TFMessage]
+ * /wheel/odom [nav_msgs/Odometry]
+
+
+Node [/navsat_transform]
+
+
+Subscriptions: 
+ * /gps/fix [sensor_msgs/NavSatFix]
+ * /imu/data [unknown type]
+ * /odometry/filtered_map [nav_msgs/Odometry]
+ * /tf [tf2_msgs/TFMessage]
+ * /tf_static [tf2_msgs/TFMessage]
+
+
+Node [/rtabmap/rtabmap]
+
+Subscriptions: 
+ * /camera/depth/depth_registered [sensor_msgs/Image]
+ * /camera/rgb/camera_info [sensor_msgs/CameraInfo]
+ * /camera/rgb/image_rect_color [sensor_msgs/Image]
+ * /odometry/filtered [nav_msgs/Odometry]
+ * /rtabmap/goal [unknown type]
+ * /rtabmap/goal_node [unknown type]
+ * /rtabmap/move_base/feedback [unknown type]
+ * /rtabmap/move_base/result [unknown type]
+ * /rtabmap/move_base/status [unknown type]
+ * /scan [sensor_msgs/LaserScan]
+ * /tf [tf2_msgs/TFMessage]
+ * /tf_static [tf2_msgs/TFMessage]
+
