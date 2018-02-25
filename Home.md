@@ -71,7 +71,8 @@ Welcome to the robot_sensors wiki!
 
 ## EKF
 * `roslaunch robot_sensors my_ekf_wheel_imu.launch`
-* `roslaunch robot_sensors my_ekf.launch`
+* `roslaunch robot_sensors my_ekf.launch Fusing_GPS_Data:=false`
+* `roslaunch robot_sensors my_ekf.launch Fusing_GPS_Data:=true`
 
 ## rviz
 ## bringup
