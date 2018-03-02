@@ -17,6 +17,14 @@ Welcome to the robot_sensors wiki!
 * `roscd robot_sensors/rules`
 * `sudo chmod +x initenv.sh`
 * `sudo sh initenv.sh`
+* `cd /etc/udev/rules.d`
+
+* `sudo gedit /etc/udev/rules.d/razor_imu_9dof.rules`
+* `sudo cp razor_imu_10736.rules`
+* `sudo rm razor_imu_10736.rules`
+
+
+
 
 
 # Launch
@@ -171,4 +179,3 @@ Subscriptions:
  * /scan [sensor_msgs/LaserScan]
  * /tf [tf2_msgs/TFMessage]
  * /tf_static [tf2_msgs/TFMessage]
-
