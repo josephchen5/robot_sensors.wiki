@@ -88,6 +88,11 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors midTank_bringup.launch ZED_publish_tf:=false`
 * With zed odometry: `roslaunch robot_sensors midTank_bringup.launch ZED_publish_tf:=true`
 
+## gmapping
+* `roslaunch robot_sensors my_gmapping.launch`
+
+## move_base
+* `roslaunch robot_sensors my_move_base.launch`
 
 ## EKF
   odom0: wheel/odom
