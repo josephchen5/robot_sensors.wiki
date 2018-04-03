@@ -32,10 +32,6 @@ Welcome to the robot_sensors wiki!
 * `sudo cp razor_imu_10736.rules`
 * `sudo rm razor_imu_10736.rules`
 
-
-
-
-
 # Launch
 ## tf
 * `roslaunch robot_sensors midtank_tf.launch.xml`
@@ -92,7 +88,9 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_ekf.launch Fusing_GPS_Data:=true`
 
 ## rviz
-* rosrun rviz rviz -d `rospack find robot_sensors`/rviz/rbx1_nav.rviz
+> rosrun rviz rviz -d `rospack find robot_sensors`/rviz/rbx1_nav.rviz
+
+
 
 ## bringup
 * `TF`  `IMU`   `Arduino`  `ZED` `ydlidar` `GPS`
