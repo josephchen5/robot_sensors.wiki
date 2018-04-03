@@ -88,7 +88,9 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_ekf.launch Fusing_GPS_Data:=true`
 
 ## rviz
-> rosrun rviz rviz -d `rospack find robot_sensors`/rviz/rbx1_nav.rviz
+> 1. 
+***
+rosrun rviz rviz -d `rospack find robot_sensors`/rviz/rbx1_nav.rviz
 
 
 
