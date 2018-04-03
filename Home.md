@@ -92,6 +92,8 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_ekf.launch Fusing_GPS_Data:=true`
 
 ## rviz
+* `rosrun rviz rviz -d `rospack find robot_sensors`/rviz/rbx1_nav.rviz`
+
 ## bringup
 * `TF`  `IMU`   `Arduino`  `ZED` `ydlidar` `GPS`
 * `roslaunch robot_sensors midTank_bringup.launch ZED_publish_tf:=false`
@@ -102,6 +104,8 @@ Welcome to the robot_sensors wiki!
 
 ## move_base
 * `roslaunch robot_sensors my_move_base.launch`
+* `roslaunch robot_sensors fake_move_base_blank_map.launch`
+
 
 ## EKF
   odom0: wheel/odom
