@@ -105,6 +105,8 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
 * `roslaunch robot_sensors fake_move_base_blank_map.launch`
 * `ros-kinetic-map-server`
+* `rosparam delete /move_base`
+* `roslaunch robot_sensors fake_move_base_map_with_obstacles.launch`
 
 ## EKF
   odom0: wheel/odom
