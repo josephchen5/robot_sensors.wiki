@@ -105,7 +105,7 @@ Welcome to the robot_sensors wiki!
 ## move_base
 * `roslaunch robot_sensors my_move_base.launch`
 * `roslaunch robot_sensors fake_move_base_blank_map.launch`
-
+* `ros-kinetic-map-server`
 
 ## EKF
   odom0: wheel/odom
