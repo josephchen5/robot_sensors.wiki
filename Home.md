@@ -110,7 +110,7 @@ Welcome to the robot_sensors wiki!
 * `rosparam delete /move_base`
 * `roslaunch robot_sensors fake_move_base_map_with_obstacles.launch`
 * `roslaunch robot_sensors move_base_blank_map_with_scan.launch`
-
+roslaunch robot_sensors midTank_move_base.launch
 ## EKF
   odom0: wheel/odom
   odom0_config: [true, true, false,
