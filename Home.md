@@ -18,6 +18,8 @@ Welcome to the robot_sensors wiki!
 * `ls -l /dev |grep ttyUSB`
 * `ls /dev/ttyACM*`
 * `ls -l /dev|grep ttyACM`
+* `ls /dev/video*`
+* `ls -l /dev|grep video`
 * `sudo chmod a+rw /dev/ttyACM0`
 * `sudo chmod a+rw /dev/input/js0`
 
