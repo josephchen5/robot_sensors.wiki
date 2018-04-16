@@ -64,7 +64,7 @@ Welcome to the robot_sensors wiki!
 ## usb_cam
 [ros usb_cam](http://wiki.ros.org/usb_cam)
 * `sudo apt-get install v4l-utils`
-* `roslaunch robot_sensors usb_cam.launch video_device:=/dev/video1`
+* `roslaunch robot_sensors usb_cam.launch video_device:=/dev/video1 image_view:=false`
 * // B) With rtabmap odometry:
 * `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=false`
 
