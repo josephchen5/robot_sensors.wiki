@@ -23,7 +23,6 @@ Welcome to the robot_sensors wiki!
 * `sudo chmod a+rw /dev/ttyACM0`
 * `sudo chmod a+rw /dev/input/js0`
 
-
 ## usb device udev install
 * `roscd robot_sensors/rules`
 * `sudo chmod +x initenv.sh`
@@ -61,6 +60,16 @@ Welcome to the robot_sensors wiki!
 * `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=true`
 * // B) With rtabmap odometry:
 * `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=false`
+
+## usb_cam
+[ros usb_cam](http://wiki.ros.org/usb_cam)
+* `sudo apt-get install v4l-utils`
+
+* // A) With zed odometry:
+* `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=true`
+* // B) With rtabmap odometry:
+* `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=false`
+
 
 
 ## base_link
