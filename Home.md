@@ -69,7 +69,7 @@ Welcome to the robot_sensors wiki!
 * `sudo apt-get install v4l-utils`
 * `ls /dev/video*`
 * `roslaunch robot_sensors usb_cam.launch video_device:=/dev/video1 image_view:=false`
-
+* `rosrun camera_calibration cameracalibrator.py --size 8x6 --square 0.025 image:=/usb_cam/image_raw camera:=/usb_cam`
 
 ## base_link
 * `roslaunch robot_sensors my_bigTank_arduino_tf.launch`
