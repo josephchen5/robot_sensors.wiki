@@ -2,6 +2,9 @@ Welcome to the robot_sensors wiki!
 印表機驅動  http://download.ebz.epson.net/dsc/search/01/search/searchModule
 
 * `sudo apt-get install synaptic`
+*   <?xml version="1.0"?>
+*   <?xml version="1.0" encoding="UTF-8"?>
+
 ### Create a ROS Workspace
 * `mkdir -p ~/catkin_ws/src`
 * `cd ~/catkin_ws/`
