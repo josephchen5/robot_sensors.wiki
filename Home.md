@@ -83,6 +83,11 @@ Welcome to the robot_sensors wiki!
 * use lidar scan
 * `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=true subscribe_scan:=true Grid_FromDepth:=false`      (approx sync)
 
+## fiducial_slam
+* `roslaunch robot_sensors aruco_detect.launch`   
+* `roslaunch robot_sensors fiducial_slam.launch`
+* `roslaunch robot_sensors fiducial_rviz.launch`
+
 
 ## GPS
 * https://github.com/KumarRobotics/ublox.git
