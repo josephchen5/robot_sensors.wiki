@@ -10,8 +10,10 @@ Welcome to the robot_sensors wiki!
 * `cd ~/catkin_ws/`
 * `catkin_make`
 * `echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc`
-
+* `git clone XXXXXXX    -b indigo-devel`
+* `git clone XXXXXXX     -b kinetic-devel ` 
 * `rosdep install --from-paths src --ignore-src`
+* sudo chmod +x ./OOXX.run #賦予run檔有執行權限
 
 
 # udev
