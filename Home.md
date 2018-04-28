@@ -47,6 +47,13 @@ Welcome to the robot_sensors wiki!
 * `sudo cp razor_imu_10736.rules`
 * `sudo rm razor_imu_10736.rules`
 
+## ROS_multiMachine install
+https://github.com/Hypha-ROS/hypharos_racecar/tree/ver.1-release/document/ROS_multiMachine
+* `roscd robot_sensors/wifi`
+* `sudo chmod +x wifi.sh`
+* `sudo sh wifi.sh`
+
+
 # Launch
 ## tf
 * `roslaunch robot_sensors midtank_tf.launch.xml`
