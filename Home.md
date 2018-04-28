@@ -6,6 +6,14 @@ Welcome to the robot_sensors wiki!
 * <?xml version="1.0"?>
 * <?xml version="1.0" encoding="UTF-8"?>
 
+#### odroid   ################ 客戶
+* `export ROS_MASTER_URI=http://192.168.43.196:11311`
+* `export ROS_IP=192.168.43.84`
+#### Pc  ################host
+* `export ROS_IP=192.168.43.196`
+
+
+
 ### Create a ROS Workspace
 * `mkdir -p ~/catkin_ws/src`
 * `cd ~/catkin_ws/`
