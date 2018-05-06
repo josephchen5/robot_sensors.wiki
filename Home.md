@@ -67,6 +67,14 @@ https://github.com/Hypha-ROS/hypharos_racecar/tree/ver.1-release/document/ROS_mu
 * 3D visualization only:
 > `roslaunch robot_sensors razor-display.launch`
 * `roslaunch robot_sensors my_razor-pub.launch razor_SEN:=10736`
+## bno055_usb_stick
+https://github.com/josephchen5/bno055_usb_stick_msgs.git
+bno055_usb_stick_msgs https://github.com/yoshito-n-students/bno055_usb_stick_msgs
+* `roslaunch bno055_usb_stick bno055_usb_stick.launch `
+
+
+
+
 ## px4
 * `sudo apt-get install ros-indigo-mavros`
 * `sudo apt-get install ros-kinetic-mavros`
