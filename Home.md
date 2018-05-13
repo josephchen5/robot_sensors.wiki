@@ -154,6 +154,8 @@ git clone https://github.com/josephchen5/ros_arduino_bridge.git -b ekf-devel
 * `roslaunch robot_sensors move_base_blank_map_with_scan.launch`
 * `roslaunch robot_sensors midTank_move_base.launch`
 * `roslaunch robot_sensors turtlebot_move_base.launch`
+* `roslaunch robot_sensors hypharos_minibot_move_base.launch`
+
 
 ## EKF
   odom0: wheel/odom
