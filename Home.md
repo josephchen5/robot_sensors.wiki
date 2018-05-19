@@ -55,6 +55,13 @@ https://github.com/Hypha-ROS/hypharos_racecar/tree/ver.1-release/document/ROS_mu
 
 
 # Launch
+## Joystick
+* `ls /dev/input/`
+* `ls -l /dev/input/jsX`
+* `sudo chmod a+rw /dev/input/jsX`
+* `rosparam set joy_node/dev "/dev/input/jsX"`
+* `rosrun joy joy_node`
+
 ## tf
 * `roslaunch robot_sensors midtank_tf.launch.xml`
 ## imu
