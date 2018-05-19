@@ -55,12 +55,15 @@ https://github.com/Hypha-ROS/hypharos_racecar/tree/ver.1-release/document/ROS_mu
 
 
 # Launch
-## Joystick
+## Teleop
 * `ls /dev/input/`
 * `ls -l /dev/input/jsX`
 * `sudo chmod a+rw /dev/input/jsX`
 * `rosparam set joy_node/dev "/dev/input/jsX"`
 * `rosrun joy joy_node`
+* `roslaunch robot_sensors xbox360_teleop.launch`
+* `roslaunch robot_sensors keyboard_teleop.launch`
+
 
 ## tf
 * `roslaunch robot_sensors midtank_tf.launch.xml`
@@ -109,8 +112,6 @@ git clone https://github.com/josephchen5/ros_arduino_bridge.git -b ekf-devel
 * `roslaunch robot_sensors my_bigTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_tf.launch`
 * `roslaunch robot_sensors my_midTank_arduino_NO_tf.launch`
-
-* `roslaunch robot_sensors keyboard_teleop.launch`
 
 ## rtabmap
 * `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=false`     (exact sync)
