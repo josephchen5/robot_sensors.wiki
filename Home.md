@@ -5,6 +5,9 @@ Welcome to the robot_sensors wiki!
 * `sudo apt-get install gedit`
 * <?xml version="1.0"?>
 * <?xml version="1.0" encoding="UTF-8"?>
+* `sudo apt-get install terminator`
+[使用參考](https://dotblogs.com.tw/jason_wang/2016/12/07/linux_terminator)
+
 
 #### odroid   ################ 客戶
 * `export ROS_MASTER_URI=http://192.168.43.196:11311`
