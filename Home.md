@@ -152,6 +152,7 @@ git clone https://github.com/josephchen5/ros_arduino_bridge.git -b ekf-devel
 
 ## gmapping
 * `roslaunch robot_sensors my_gmapping.launch`
+* `roslaunch robot_sensors my_gmapping_rbx1.launch`
 
 ## move_base
 * `roslaunch robot_sensors my_move_base.launch`
