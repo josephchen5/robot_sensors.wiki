@@ -99,6 +99,8 @@ bno055_usb_stick_msgs https://github.com/yoshito-n-students/bno055_usb_stick_msg
 * `roslaunch robot_sensors lidar.launch`
 ## ZED
 * `roslaunch robot_sensors display.launch`
+* `roslaunch robot_sensors zed.launch`
+
 * // A) With zed odometry:
 * `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=true`
 * // B) With rtabmap odometry:
