@@ -124,6 +124,10 @@ git clone https://github.com/josephchen5/ros_arduino_bridge.git -b ekf-devel
 * use lidar scan
 * `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=true subscribe_scan:=true Grid_FromDepth:=false`      (approx sync)
 
+
+* // B) With zed odometry
+* `roslaunch rtabmap_ros rtabmap.launch rtabmap_args:="--delete_db_on_start" depth_topic:=/camera/depth/depth_registered frame_id:=zed_camera_center approx_sync:=false visual_odometry:=false odom_topic:=/camera/odom`
+
 ## fiducial_slam
 * `roslaunch robot_sensors aruco_detect.launch`   
 * `roslaunch robot_sensors fiducial_slam.launch`
