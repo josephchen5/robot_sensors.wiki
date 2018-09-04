@@ -126,7 +126,7 @@ git clone https://github.com/josephchen5/ros_arduino_bridge.git -b ekf-devel
 
 
 * // B) With zed odometry
-* `roslaunch rtabmap_ros rtabmap.launch rtabmap_args:="--delete_db_on_start" depth_topic:=/camera/depth/depth_registered frame_id:=zed_camera_center approx_sync:=false visual_odometry:=false odom_topic:=/camera/odom`
+* `roslaunch rtabmap_ros rtabmap.launch rtabmap_args:="--delete_db_on_start" depth_topic:=/camera/depth/depth_registered frame_id:=zed_camera_center approx_sync:=false visual_odometry:=false odom_topic:=/camera/odom rviz:=true rtabmapviz:=false`
 
 ## fiducial_slam
 * `roslaunch robot_sensors aruco_detect.launch`   
