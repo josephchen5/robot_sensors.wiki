@@ -65,6 +65,7 @@ https://github.com/Hypha-ROS/hypharos_racecar/tree/ver.1-release/document/ROS_mu
 * `rosparam set joy_node/dev "/dev/input/jsX"`
 * `rosrun joy joy_node`
 * `roslaunch robot_sensors xbox360_teleop.launch`
+* `sudo apt-get install ros-indigo-turtlebot-teleop`
 * `roslaunch robot_sensors keyboard_teleop.launch`
 
 
