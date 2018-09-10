@@ -269,3 +269,32 @@ Subscriptions:
  * /scan [sensor_msgs/LaserScan]
  * /tf [tf2_msgs/TFMessage]
  * /tf_static [tf2_msgs/TFMessage]
+
+http://kuster.pixnet.net/blog/post/17561560-%E8%A7%A3%E6%B1%BAsudo%E6%99%82%E9%96%93%E9%8C%AF%E8%AA%A4%E3%80%81%E8%9E%A2%E5%B9%95%E8%A7%A3%E6%9E%90%E5%BA%A6%E3%80%81%E9%81%A0%E7%AB%AF%E4%BB%8B%E9%9D%A2
+
+sudo gedit /etc/X11/xorg.conf
+
+Section "Monitor"
+        Identifier      "Generic Monitor"
+        Option          "DPMS"
+        HorizSync       30-70
+        VertRefresh     50-160
+EndSection
+
+
+
+Section "Screen"
+        Identifier      "Screen0"
+        Device          "945GM"
+        Monitor         "Acer AL1711"
+        DefaultDepth    24
+        SubSection "Display"
+               Depth           16
+               Modes           "1024x768" 
+        EndSubSection
+EndSection
+
+
+
+
+
