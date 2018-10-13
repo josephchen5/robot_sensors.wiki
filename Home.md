@@ -158,6 +158,8 @@ git clone https://github.com/josephchen5/ros_arduino_bridge.git -b ekf-devel
 * `TF`  `IMU`   `Arduino`  `ZED` `ydlidar` `GPS`
 * `roslaunch robot_sensors midTank_bringup.launch ZED_publish_tf:=false`
 * With zed odometry: `roslaunch robot_sensors midTank_bringup.launch ZED_publish_tf:=true`
+* `roslaunch robot_sensors TankTB400_bringup.launch`
+
 
 ## gmapping
 * `roslaunch robot_sensors my_gmapping.launch`
