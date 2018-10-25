@@ -101,11 +101,8 @@ bno055_usb_stick_msgs https://github.com/yoshito-n-students/bno055_usb_stick_msg
 ## ZED
 * `roslaunch robot_sensors zed_display.launch`
 * `roslaunch robot_sensors zed.launch`
-
 * // A) With zed odometry:
-* `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=true`
 * // B) With rtabmap odometry:
-* `roslaunch robot_sensors my_ZED_cam.launch publish_tf:=false`
 
 ## usb_cam
 [ros usb_cam](http://wiki.ros.org/usb_cam)
@@ -122,6 +119,8 @@ git clone https://github.com/josephchen5/ros_arduino_bridge.git -b ekf-devel
 * `roslaunch robot_sensors my_midTank_arduino_NO_tf.launch`
 
 ## rtabmap
+
+* `roslaunch robot_sensors zed_rtabmap.launch` 
 * `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=false`     (exact sync)
 * use lidar scan
 * `roslaunch robot_sensors my_rtabmap.launch rtabmap_approx_sync:=true subscribe_scan:=true Grid_FromDepth:=false`      (approx sync)
