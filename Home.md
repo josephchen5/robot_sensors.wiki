@@ -12,6 +12,7 @@ Welcome to the robot_sensors wiki!
 [參考](https://shannon112.blogspot.com/2017/08/parallelsubuntu-800x600-for-mac.html)
 * `sudo xdiagnose`
 * `sudo reboot`
+
 [調整遠端參考](https://poychang.github.io/change-ubuntu-screen-resolution-host-on-virtualbox/)
 
 #### odroid   ################ 客戶
