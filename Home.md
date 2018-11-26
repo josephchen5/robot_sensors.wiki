@@ -88,7 +88,8 @@ https://github.com/Hypha-ROS/hypharos_racecar/tree/ver.1-release/document/ROS_mu
 > `roslaunch robot_sensors razor-display.launch`
 * `roslaunch robot_sensors my_razor-pub.launch razor_SEN:=10736`
 ## bno055_usb_stick
-git clone https://github.com/josephchen5/bno055_usb_stick.git
+> `git clone https://github.com/josephchen5/bno055_usb_stick.git`
+> `git clone https://github.com/yoshito-n-students/bno055_usb_stick_msgs`
 bno055_usb_stick_msgs https://github.com/yoshito-n-students/bno055_usb_stick_msgs
 * `roslaunch bno055_usb_stick bno055_usb_stick.launch `
 
