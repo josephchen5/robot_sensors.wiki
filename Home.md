@@ -92,6 +92,7 @@ https://github.com/Hypha-ROS/hypharos_racecar/tree/ver.1-release/document/ROS_mu
 > `git clone https://github.com/yoshito-n-students/bno055_usb_stick_msgs`
 bno055_usb_stick_msgs https://github.com/yoshito-n-students/bno055_usb_stick_msgs
 * `roslaunch bno055_usb_stick bno055_usb_stick.launch `
+* `roslaunch robot_sensors bno055_usb_stick.launch `
 
 
 
