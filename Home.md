@@ -15,6 +15,11 @@ Welcome to the robot_sensors wiki!
 
 [調整遠端參考](https://poychang.github.io/change-ubuntu-screen-resolution-host-on-virtualbox/)
 
+
+### Wubi for Ubuntu 18.04.1
+https://github.com/hakuna-m/wubiuefi/releases
+
+
 #### odroid   ################ 客戶
 * `export ROS_MASTER_URI=http://192.168.43.196:11311`
 * `export ROS_IP=192.168.43.84`
