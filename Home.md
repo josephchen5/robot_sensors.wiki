@@ -18,7 +18,7 @@ Welcome to the robot_sensors wiki!
 
 ### Wubi for Ubuntu 18.04.1
 https://github.com/hakuna-m/wubiuefi/releases
-
+https://blog.xuite.net/yh96301/blog/39114583-Windows+7+%E5%AE%89%E8%A3%9D+Ubuntu
 
 #### odroid   ################ 客戶
 * `export ROS_MASTER_URI=http://192.168.43.196:11311`
