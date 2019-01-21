@@ -2,6 +2,7 @@ Welcome to the robot_sensors wiki!
 印表機驅動  http://download.ebz.epson.net/dsc/search/01/search/searchModule
 
 * `sudo apt-get install synaptic`
+* `sudo apt-get install gparted`
 * `sudo apt-get install gedit`
 * <?xml version="1.0"?>
 * <?xml version="1.0" encoding="UTF-8"?>
