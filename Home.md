@@ -12,6 +12,9 @@ Welcome to the robot_sensors wiki!
 
 [Open Broadcaster Software](https://obsproject.com/wiki/install-instructions#linux)
 
+[NoMachine for Everybody](https://www.nomachine.com/download/linux&id=1)
+
+
 ### 調整螢幕解析度
 [參考](https://shannon112.blogspot.com/2017/08/parallelsubuntu-800x600-for-mac.html)
 * `sudo xdiagnose`
