@@ -40,6 +40,7 @@ https://blog.xuite.net/yh96301/blog/39114583-Windows+7+%E5%AE%89%E8%A3%9D+Ubuntu
 * `cd ~/catkin_ws/`
 * `catkin_make`
 * `echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc`
+* `printenv | grep ROS`
 * `git clone XXXXXXX    -b indigo-devel`
 * `git clone XXXXXXX     -b kinetic-devel ` 
 * `rosdep install --from-paths src --ignore-src`
