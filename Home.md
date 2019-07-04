@@ -47,6 +47,7 @@ https://blog.xuite.net/yh96301/blog/39114583-Windows+7+%E5%AE%89%E8%A3%9D+Ubuntu
 * `git clone XXXXXXX     -b kinetic-devel ` 
 * `rosdep install --from-paths src --ignore-src`
 * `rosdep install -y -r --from-paths src --ignore-src`
+* `rosdep install -r --from-paths . --ignore-src`
 * sudo chmod +x ./OOXX.run #賦予run檔有執行權限
 
 
