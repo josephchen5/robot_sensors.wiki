@@ -5,6 +5,7 @@ Welcome to the robot_sensors wiki!
 * `sudo apt-get install gparted`
 * `sudo apt-get install gedit`
 * `sudo apt-get install kolourpaint4`
+* `sudo ntfsfix /dev/sdb1`
 
 <?xml version="1.0"?>
 <?xml version="1.0" encoding="UTF-8"?>
