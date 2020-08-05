@@ -46,6 +46,7 @@ https://blog.xuite.net/yh96301/blog/39114583-Windows+7+%E5%AE%89%E8%A3%9D+Ubuntu
 * `printenv | grep ROS`
 * `git clone XXXXXXX    -b indigo-devel`
 * `git clone XXXXXXX     -b kinetic-devel ` 
+* `rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO`
 * `rosdep install --from-paths src --ignore-src`
 * `rosdep install -y -r --from-paths src --ignore-src`
 * `rosdep install -r --from-paths . --ignore-src`
